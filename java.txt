@@ -1,0 +1,19 @@
+public class Educator {
+    private String name;
+    private String institution;
+
+    public Educator(String name, String institution) {
+        this.name = name;
+        this.institution = institution;
+    }
+
+    public void displayInfo() {
+        System.out.println("Educator Name: " + name);
+        System.out.println("Teaching at: " + institution);
+    }
+
+    public static void main(String[] args) {
+        Educator teacher = new Educator("Ali", "Government Graduate College");
+        teacher.displayInfo();
+    }
+}
